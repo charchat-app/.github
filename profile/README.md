@@ -1,4 +1,4 @@
-<img src="assets/banner.svg" width="1080" alt="CharChat · 캐릭터 창작과 AI 대화" />
+<img src="https://raw.githubusercontent.com/charchat-app/.github/3aa04a3faf98cad3f97fe93febf8839065e178c6/profile/assets/banner.svg" width="1080" alt="CharChat · 캐릭터 창작과 AI 대화" />
 
 ## Repositories
 
