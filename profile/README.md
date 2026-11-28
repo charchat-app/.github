@@ -1,4 +1,4 @@
-<img src="https://raw.githubusercontent.com/charchat-app/.github/main/profile/assets/banner.svg" width="100%" alt="CharChat — 별자리로 이어진 두 말풍선" />
+<img src="https://raw.githubusercontent.com/charchat-app/.github/main/profile/assets/banner.svg" width="1000" alt="CharChat — 별자리로 이어진 두 말풍선" />
 
 ## About CharChat
 
