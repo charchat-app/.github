@@ -17,19 +17,19 @@
 
 ## Meet the Team
 
-<p><a href="https://github.com/jo-narae"><img align="left" src="https://avatars.githubusercontent.com/u/23698916?v=4" width="80" height="80" alt="조나래 GitHub 프로필" /></a>
-<a href="https://github.com/jo-narae"><strong>조나래</strong></a> · Project &amp; Technical Lead<br/>
-CharChat의 제품 방향과 시스템 아키텍처를 설계하고 기술적 의사결정을 이끕니다.</p>
-<br clear="all" />
-
-<p><a href="https://github.com/dannyk20"><img align="left" src="https://avatars.githubusercontent.com/u/44746738?v=4" width="80" height="80" alt="강태훈 GitHub 프로필" /></a>
-<a href="https://github.com/dannyk20"><strong>강태훈</strong></a> · AI Engineer<br/>
-캐릭터와 세계관 제작 시스템을 개발하고, AI 가드레일과 콘텐츠 검수 체계를 설계합니다.</p>
-<br clear="all" />
-
-<p><a href="https://github.com/EHWIYA"><img align="left" src="https://avatars.githubusercontent.com/u/150232499?v=4" width="80" height="80" alt="이휘 GitHub 프로필" /></a>
-<a href="https://github.com/EHWIYA"><strong>이휘</strong></a> · AI Engineer<br/>
-캐릭터의 정체성과 서사적 일관성을 유지하는 대화 아키텍처와 프롬프트 시스템을 개발합니다.</p>
-<br clear="all" />
+<table>
+<tr>
+  <td align="center" valign="middle" height="96"><a href="https://github.com/jo-narae"><img src="https://avatars.githubusercontent.com/u/23698916?v=4" width="64" height="64" alt="조나래 GitHub 프로필" /></a></td>
+  <td valign="middle"><a href="https://github.com/jo-narae"><strong>조나래</strong></a><br/><sub>Project &amp; Technical Lead</sub><br/>제품의 방향성과 시스템 아키텍처를 설계하고 기술적 의사결정을 주도합니다.</td>
+</tr>
+<tr>
+  <td align="center" valign="middle" height="96"><a href="https://github.com/dannyk20"><img src="https://avatars.githubusercontent.com/u/44746738?v=4" width="64" height="64" alt="강태훈 GitHub 프로필" /></a></td>
+  <td valign="middle"><a href="https://github.com/dannyk20"><strong>강태훈</strong></a><br/><sub>AI Engineer</sub><br/>캐릭터와 세계관의 창작 시스템을 개발하고 안전한 AI 경험을 구현합니다.</td>
+</tr>
+<tr>
+  <td align="center" valign="middle" height="96"><a href="https://github.com/EHWIYA"><img src="https://avatars.githubusercontent.com/u/150232499?v=4" width="64" height="64" alt="이휘 GitHub 프로필" /></a></td>
+  <td valign="middle"><a href="https://github.com/EHWIYA"><strong>이휘</strong></a><br/><sub>AI Engineer</sub><br/>캐릭터의 정체성과 서사의 연속성을 유지하는 AI 대화 시스템을 개발합니다.</td>
+</tr>
+</table>
 
 <sub>© 2026 CharChat Team</sub>
