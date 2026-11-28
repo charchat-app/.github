@@ -17,10 +17,10 @@
 
 ## Meet the Team
 
-<a href="https://github.com/jo-narae"><img src="assets/team-jo-narae.svg" width="97%" alt="조나래 · Project &amp; Technical Lead — 제품의 방향성과 시스템 아키텍처를 설계하고 기술적 의사결정을 주도합니다." /></a>
+<a href="https://github.com/jo-narae"><img src="assets/team-jo-narae.svg" width="97%" alt="조나래 · Project Technical Lead — 제품의 방향성과 시스템 아키텍처를 설계하고 기술적 의사결정을 주도합니다." /></a>
 
-<a href="https://github.com/dannyk20"><img src="assets/team-dannyk20.svg" width="97%" alt="강태훈 · AI Engineer — 캐릭터와 세계관의 창작 시스템을 개발하고 안전한 AI 경험을 구현합니다." /></a>
+<a href="https://github.com/dannyk20"><img src="assets/team-dannyk20.svg" width="97%" alt="강태훈 · AI Engineer &amp; Full-Stack Developer — 캐릭터와 세계관의 창작 시스템을 개발하고 안전한 AI 경험을 구현합니다." /></a>
 
-<a href="https://github.com/EHWIYA"><img src="assets/team-ehwiya.svg" width="97%" alt="이휘 · AI Engineer — 캐릭터의 정체성과 서사의 연속성을 유지하는 AI 대화 시스템을 개발합니다." /></a>
+<a href="https://github.com/EHWIYA"><img src="assets/team-ehwiya.svg" width="97%" alt="이휘 · AI Engineer &amp; Full-Stack Developer — 캐릭터의 정체성과 서사의 연속성을 유지하는 AI 대화 시스템을 개발합니다." /></a>
 
 <sub>© 2026 CharChat Team</sub>
