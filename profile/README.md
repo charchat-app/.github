@@ -99,7 +99,7 @@ AI와의 대화를 통해 살아 있는 이야기를 만들어가는 서비스�
   <tr>
     <td align="center" width="33%">
       <a href="https://github.com/jo-narae">
-        <img src="https://github.com/jo-narae.png" alt="jo-narae GitHub 프로필" width="100"/>
+        <img src="https://avatars.githubusercontent.com/u/23698916?v=4" alt="jo-narae GitHub 프로필" width="100"/>
       </a>
       <h3>조나래</h3>
       <b>Project & Technical Lead</b>
@@ -112,7 +112,7 @@ AI와의 대화를 통해 살아 있는 이야기를 만들어가는 서비스�
     </td>
     <td align="center" width="33%">
       <a href="https://github.com/dannyk20">
-        <img src="https://github.com/dannyk20.png" alt="dannyk20 GitHub 프로필" width="100"/>
+        <img src="https://avatars.githubusercontent.com/u/44746738?v=4" alt="dannyk20 GitHub 프로필" width="100"/>
       </a>
       <h3>강태훈</h3>
       <b>AI Engineer</b>
@@ -125,7 +125,7 @@ AI와의 대화를 통해 살아 있는 이야기를 만들어가는 서비스�
     </td>
     <td align="center" width="33%">
       <a href="https://github.com/EHWIYA">
-        <img src="https://github.com/EHWIYA.png" alt="EHWIYA GitHub 프로필" width="100"/>
+        <img src="https://avatars.githubusercontent.com/u/150232499?v=4" alt="EHWIYA GitHub 프로필" width="100"/>
       </a>
       <h3>이휘</h3>
       <b>AI Engineer</b>
