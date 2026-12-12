@@ -23,4 +23,10 @@
 
 <a href="https://github.com/EHWIYA"><img src="https://raw.githubusercontent.com/charchat-app/.github/069207d2b601260998acc1486498d2778547c370/profile/assets/team-ehwiya.svg" width="97%" alt="이휘 · AI Engineer &amp; Full-Stack Developer — 캐릭터의 정체성과 서사의 연속성을 유지하는 AI 대화 시스템을 개발합니다." /></a>
 
+<a href="https://github.com/existmaster"><img src="assets/team-existmaster.svg" width="97%" alt="윤성열 · Technical Advisor — 기술 전략과 시스템 아키텍처에 자문하며, 주요 기술 의사결정을 함께 검토합니다." /></a>
+
+<a href="https://github.com/cici052811-sketch"><img src="assets/team-cici052811-sketch.svg" width="97%" alt="조아라 · UX/UI Design Lead — 사용자 경험과 인터페이스 디자인을 이끌고, 서비스 전반의 디자인 방향을 정합니다." /></a>
+
+<a href="https://github.com/leesungryeong"><img src="assets/team-leesungryeong.svg" width="97%" alt="이성령 · UX/UI Designer — 사용자 흐름과 화면을 함께 설계하고, 서비스의 UI 디자인을 구체화합니다." /></a>
+
 <sub>© 2026 CharChat Team</sub>
