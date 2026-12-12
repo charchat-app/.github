@@ -1,4 +1,4 @@
-<img src="https://raw.githubusercontent.com/charchat-app/.github/3aa04a3faf98cad3f97fe93febf8839065e178c6/profile/assets/banner.svg" width="1080" alt="CharChat · 캐릭터 창작과 AI 대화" />
+<img src="https://raw.githubusercontent.com/charchat-app/.github/main/profile/assets/banner.svg" width="1080" alt="CharChat · 캐릭터 창작과 AI 대화" />
 
 ## Repositories
 
@@ -17,10 +17,16 @@
 
 ## Meet the Team
 
-<a href="https://github.com/jo-narae"><img src="assets/team-jo-narae.svg" width="97%" alt="조나래 · Project Technical Lead — 제품의 방향성과 시스템 아키텍처를 설계하고 기술적 의사결정을 주도합니다." /></a>
+<p>
+<a href="https://github.com/jo-narae"><img src="https://raw.githubusercontent.com/charchat-app/.github/main/profile/assets/team-jo-narae.svg" width="32%" alt="조나래 · Project &amp; Technical Lead — 제품 총괄 · 사업화 추진 · 개발 리딩 · 기술 의사결정" /></a>
+<a href="https://github.com/dannyk20"><img src="https://raw.githubusercontent.com/charchat-app/.github/main/profile/assets/team-dannyk20.svg" width="32%" alt="강태훈 · AI Engineer &amp; Full-Stack Developer — 캐릭터·세계관 창작 시스템 · AI 안전성과 콘텐츠 검수" /></a>
+<a href="https://github.com/EHWIYA"><img src="https://raw.githubusercontent.com/charchat-app/.github/main/profile/assets/team-ehwiya.svg" width="32%" alt="이휘 · AI Engineer &amp; Full-Stack Developer — AI 대화 시스템 · 캐릭터 정체성과 서사 연속성" /></a>
+</p>
 
-<a href="https://github.com/dannyk20"><img src="https://raw.githubusercontent.com/charchat-app/.github/069207d2b601260998acc1486498d2778547c370/profile/assets/team-dannyk20.svg" width="97%" alt="강태훈 · AI Engineer &amp; Full-Stack Developer — 캐릭터와 세계관의 창작 시스템을 개발하고 안전한 AI 경험을 구현합니다." /></a>
-
-<a href="https://github.com/EHWIYA"><img src="https://raw.githubusercontent.com/charchat-app/.github/069207d2b601260998acc1486498d2778547c370/profile/assets/team-ehwiya.svg" width="97%" alt="이휘 · AI Engineer &amp; Full-Stack Developer — 캐릭터의 정체성과 서사의 연속성을 유지하는 AI 대화 시스템을 개발합니다." /></a>
+<p>
+<a href="https://github.com/existmaster"><img src="https://raw.githubusercontent.com/charchat-app/.github/main/profile/assets/team-existmaster.svg" width="32%" alt="윤성열 · Technical Advisor — 기술 전략 · 아키텍처 자문 · 주요 기술 의사결정 검토" /></a>
+<a href="https://github.com/cici052811-sketch"><img src="https://raw.githubusercontent.com/charchat-app/.github/main/profile/assets/team-cici052811-sketch.svg" width="32%" alt="조아라 · UX/UI Design Lead — UX/UI 디자인 리드 · 서비스 디자인 방향 수립" /></a>
+<a href="https://github.com/leesungryeong"><img src="https://raw.githubusercontent.com/charchat-app/.github/main/profile/assets/team-leesungryeong.svg" width="32%" alt="이성령 · UX/UI Designer — 사용자 흐름 · 화면 설계 · UI 디자인 구체화" /></a>
+</p>
 
 <sub>© 2026 CharChat Team</sub>
