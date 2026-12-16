@@ -18,7 +18,7 @@
 ## Meet the Team
 
 <p>
-<a href="https://github.com/jo-narae"><img src="https://raw.githubusercontent.com/charchat-app/.github/main/profile/assets/team-jo-narae.svg" width="32%" alt="조나래 · Project &amp; Technical Lead — 제품 총괄 · 사업화 추진 · 개발 리딩 · 기술 의사결정" /></a>
+<a href="https://github.com/jo-narae"><img src="https://raw.githubusercontent.com/charchat-app/.github/main/profile/assets/team-jo-narae.svg" width="32%" alt="조나래 · Product Owner &amp; Technical Lead — 제품 총괄 · 사업화 추진 · 개발 리딩 · 기술 의사결정" /></a>
 <a href="https://github.com/dannyk20"><img src="https://raw.githubusercontent.com/charchat-app/.github/main/profile/assets/team-dannyk20.svg" width="32%" alt="강태훈 · AI Engineer &amp; Full-Stack Developer — 캐릭터·세계관 창작 시스템 · AI 안전성과 콘텐츠 검수" /></a>
 <a href="https://github.com/EHWIYA"><img src="https://raw.githubusercontent.com/charchat-app/.github/main/profile/assets/team-ehwiya.svg" width="32%" alt="이휘 · AI Engineer &amp; Full-Stack Developer — AI 대화 시스템 · 캐릭터 정체성과 서사 연속성" /></a>
 </p>
